@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1208"/>
+      <stop offset="50%" stop-color="#0e0a05"/>
+      <stop offset="100%" stop-color="#080706"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="60%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="rgba(201,168,76,0.07)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <linearGradient id="ov" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="60%" stop-color="transparent"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#glow)"/>
+  <!-- camera/studio outline elements -->
+  <rect x="400" y="280" width="400" height="280" rx="4" fill="none" stroke="rgba(201,168,76,0.1)" stroke-width="1"/>
+  <rect x="430" y="310" width="340" height="220" rx="2" fill="none" stroke="rgba(201,168,76,0.06)" stroke-width="1"/>
+  <!-- lens circle -->
+  <circle cx="600" cy="420" r="80" fill="none" stroke="rgba(201,168,76,0.1)" stroke-width="1"/>
+  <circle cx="600" cy="420" r="55" fill="none" stroke="rgba(201,168,76,0.07)" stroke-width="1"/>
+  <circle cx="600" cy="420" r="30" fill="none" stroke="rgba(201,168,76,0.12)" stroke-width="1"/>
+  <circle cx="600" cy="420" r="8" fill="rgba(201,168,76,0.08)"/>
+  <!-- frame corner marks -->
+  <polyline points="360,240 360,260 380,260" fill="none" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
+  <polyline points="840,240 840,260 820,260" fill="none" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
+  <polyline points="360,660 360,640 380,640" fill="none" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
+  <polyline points="840,660 840,640 820,640" fill="none" stroke="rgba(201,168,76,0.2)" stroke-width="1"/>
+  <text x="600" y="415" font-family="system-ui,sans-serif" font-size="8" letter-spacing="4" fill="rgba(201,168,76,0.2)" text-anchor="middle">STUDIO</text>
+  <text x="600" y="430" font-family="system-ui,sans-serif" font-size="8" letter-spacing="4" fill="rgba(201,168,76,0.2)" text-anchor="middle">VIKA FILMS</text>
+  <rect width="1200" height="900" fill="url(#ov)"/>
+  <text x="60" y="848" font-family="Georgia,serif" font-size="22" letter-spacing="1" fill="rgba(240,236,227,0.8)">The Studio</text>
+  <text x="60" y="874" font-family="system-ui,sans-serif" font-size="10" letter-spacing="4" fill="rgba(201,168,76,0.6)">MUMBAI · EST. 2019</text>
+</svg>

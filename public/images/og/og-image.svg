@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#100d07"/>
+      <stop offset="50%" stop-color="#080807"/>
+      <stop offset="100%" stop-color="#050504"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(201,168,76,0.1)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <!-- border -->
+  <rect x="30" y="30" width="1140" height="570" fill="none" stroke="rgba(201,168,76,0.15)" stroke-width="1"/>
+  <!-- corner marks -->
+  <polyline points="30,30 30,80 80,30" fill="none" stroke="rgba(201,168,76,0.3)" stroke-width="1.5"/>
+  <polyline points="1170,30 1170,80 1120,30" fill="none" stroke="rgba(201,168,76,0.3)" stroke-width="1.5"/>
+  <polyline points="30,600 30,550 80,600" fill="none" stroke="rgba(201,168,76,0.3)" stroke-width="1.5"/>
+  <polyline points="1170,600 1170,550 1120,600" fill="none" stroke="rgba(201,168,76,0.3)" stroke-width="1.5"/>
+  <!-- center logo -->
+  <text x="600" y="295" font-family="Georgia,serif" font-size="72" letter-spacing="20" fill="rgba(240,236,227,0.92)" text-anchor="middle" font-weight="300">VIKA FILMS</text>
+  <!-- gold F highlight -->
+  <text x="600" y="295" font-family="Georgia,serif" font-size="72" letter-spacing="20" fill="transparent" text-anchor="middle" font-weight="300">VIKA </text>
+  <text x="687" y="295" font-family="Georgia,serif" font-size="72" fill="rgba(201,168,76,0.95)" font-weight="300">F</text>
+  <!-- divider -->
+  <line x1="480" y1="320" x2="720" y2="320" stroke="rgba(201,168,76,0.3)" stroke-width="0.5"/>
+  <!-- tagline -->
+  <text x="600" y="360" font-family="system-ui,sans-serif" font-size="12" letter-spacing="6" fill="rgba(201,168,76,0.6)" text-anchor="middle">CINEMATIC STORYTELLING · MUMBAI, INDIA</text>
+  <!-- descriptor -->
+  <text x="600" y="410" font-family="Georgia,serif" font-size="18" fill="rgba(240,236,227,0.4)" text-anchor="middle" font-style="italic">Wedding Films · Event Coverage · Commercial Reels</text>
+</svg>
